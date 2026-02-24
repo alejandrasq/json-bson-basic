@@ -1,0 +1,15 @@
+use('mi_base_de_datos_pasq');
+db.usuarios.insertOne(
+    {
+        nombre:"Carlos santana",
+        edad:67,
+        email:"carlos@gmail.com",
+        isActive:false,
+        saldo:2315465.32132,
+        fechaRegistro: new Date(),
+        genero:"Masculino",
+        ciudad:"L.A",
+        idiomas:["Español", "Ingles"],
+        numerosTelefono:["81 86 54 7890","14 56 87 47"]
+    }
+)
